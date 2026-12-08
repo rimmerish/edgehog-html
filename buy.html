@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Buy the Edgehog Systems EH-01 experimental sampler synth." />
+  <title>Buy EH-01 — Edgehog Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --ink:#141414;
+      --panel:#202020;
+      --panel2:#2a2a2a;
+      --paper:#d4d5d6;
+      --paper2:#bfc1c3;
+      --white:#f2f2f0;
+      --muted:#96999c;
+      --orange:#e89d00;
+      --line:#505255;
+      --max:1180px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:var(--ink);
+      color:var(--white);
+      font-family:"Rajdhani",Arial,sans-serif;
+      font-size:18px;
+      line-height:1.45;
+      letter-spacing:.015em;
+    }
+
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%}
+
+    .shell{width:min(calc(100% - 40px),var(--max));margin:0 auto}
+
+    header{
+      position:sticky;
+      top:0;
+      z-index:20;
+      background:rgba(18,18,18,.96);
+      backdrop-filter:blur(9px);
+      border-bottom:1px solid #303030;
+    }
+
+    .nav{
+      min-height:72px;
+      display:flex;
+      align-items:center;
+      gap:26px;
+    }
+
+    .brand{
+      margin-right:auto;
+      font-family:"Michroma",sans-serif;
+      font-size:16px;
+      letter-spacing:.08em;
+      white-space:nowrap;
+    }
+
+    .navlinks{display:flex;align-items:center;gap:19px;flex-wrap:wrap;justify-content:flex-end}
+    .navlinks a{
+      font-size:13px;
+      font-weight:600;
+      letter-spacing:.075em;
+      text-transform:uppercase;
+      color:#c5c6c7;
+      transition:.15s ease;
+    }
+    .navlinks a:hover{color:#fff}
+    .navlinks .buy-nav{
+      color:var(--ink);
+      background:var(--orange);
+      padding:10px 14px 9px;
+    }
+
+    .hero{
+      position:relative;
+      overflow:hidden;
+      border-bottom:1px solid #333;
+      background:
+        linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.62) 38%,rgba(0,0,0,.08) 70%),
+        url('images/Grey%20cover%202%20copy.jpg') center 56% / cover no-repeat;
+      min-height:530px;
+      display:flex;
+      align-items:center;
+    }
+
+    .hero:after{
+      content:"";
+      position:absolute;
+      inset:0;
+      pointer-events:none;
+      background:linear-gradient(180deg,rgba(255,255,255,.025),transparent 35%,rgba(0,0,0,.18));
+    }
+
+    .hero-copy{position:relative;z-index:2;width:min(620px,70%);padding:80px 0 88px}
+    .eyebrow{
+      font-family:"Michroma",sans-serif;
+      color:var(--orange);
+      font-size:11px;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+      margin:0 0 18px;
+    }
+
+    h1,h2,h3{margin:0;font-weight:600}
+    h1{
+      font-family:"Michroma",sans-serif;
+      font-size:clamp(46px,7vw,90px);
+      letter-spacing:.015em;
+      line-height:.96;
+    }
+    .slash{color:var(--orange)}
+    .hero-sub{
+      margin:24px 0 0;
+      font-size:clamp(22px,3vw,33px);
+      line-height:1.1;
+      font-weight:500;
+      max-width:520px;
+    }
+    .hero-note{
+      margin:16px 0 0;
+      max-width:500px;
+      color:#c8c8c6;
+      font-size:18px;
+    }
+
+    main{background:#161616}
+
+    .buy-wrap{
+      display:grid;
+      grid-template-columns:minmax(0,1.16fr) minmax(360px,.84fr);
+      gap:0;
+      padding:72px 0 86px;
+    }
+
+    .product-visual{
+      background:var(--paper);
+      min-height:610px;
+      position:relative;
+      overflow:hidden;
+      border:1px solid #3e3f40;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .product-visual img{width:100%;height:100%;object-fit:cover}
+    .corner-mark{
+      position:absolute;
+      left:20px;
+      bottom:17px;
+      color:#202020;
+      font-family:"Michroma",sans-serif;
+      font-size:10px;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+      background:rgba(212,213,214,.82);
+      padding:7px 9px;
+    }
+
+    .purchase{
+      border:1px solid #3e3f40;
+      border-left:0;
+      background:#1b1b1b;
+      padding:46px 42px 42px;
+      display:flex;
+      flex-direction:column;
+    }
+
+    .status{
+      display:inline-flex;
+      align-items:center;
+      gap:9px;
+      width:max-content;
+      color:#c9c9c7;
+      text-transform:uppercase;
+      font-size:12px;
+      letter-spacing:.12em;
+      font-weight:600;
+      margin-bottom:25px;
+    }
+    .status-dot{width:8px;height:8px;background:var(--orange);display:inline-block}
+
+    .purchase h2{
+      font-family:"Michroma",sans-serif;
+      font-size:35px;
+      line-height:1.08;
+      letter-spacing:.02em;
+    }
+
+    .price{font-size:48px;font-weight:600;line-height:1;margin:24px 0 6px}
+    .price small{font-size:20px;font-weight:500;color:#bbb}
+    .shipping{color:#a9a9a7;margin:0 0 29px;font-size:16px}
+    .divider{height:1px;background:#3b3b3b;margin:0 0 25px}
+
+    .summary{font-size:19px;color:#d7d7d5;margin:0 0 25px}
+    .features{list-style:none;padding:0;margin:0 0 31px;border-top:1px solid #333}
+    .features li{
+      display:flex;
+      justify-content:space-between;
+      gap:18px;
+      padding:10px 0 9px;
+      border-bottom:1px solid #333;
+      color:#c4c4c2;
+      font-size:15px;
+    }
+    .features b{color:#ededeb;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+
+    .buy-btn{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:20px;
+      width:100%;
+      background:var(--orange);
+      color:#161616;
+      border:0;
+      padding:18px 19px 16px;
+      font-family:"Michroma",sans-serif;
+      font-size:13px;
+      line-height:1.2;
+      letter-spacing:.06em;
+      text-transform:uppercase;
+      font-weight:700;
+      cursor:pointer;
+      transition:transform .12s ease,filter .12s ease;
+    }
+    .buy-btn:hover{filter:brightness(1.07);transform:translateY(-1px)}
+    .buy-btn span:last-child{font-size:20px;line-height:.8}
+    .checkout-note{margin:14px 0 0;color:#808284;font-size:13px;line-height:1.35}
+
+    .info-band{background:var(--paper);color:#222;padding:74px 0}
+    .info-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:start}
+    .section-label{
+      color:#6a6b6c;
+      font-family:"Michroma",sans-serif;
+      font-size:10px;
+      text-transform:uppercase;
+      letter-spacing:.14em;
+      margin-bottom:15px;
+    }
+    .info-band h2{
+      font-family:"Michroma",sans-serif;
+      font-size:clamp(27px,4vw,45px);
+      line-height:1.12;
+      letter-spacing:.01em;
+    }
+    .info-band p{font-size:19px;max-width:640px;color:#3d3e3f}
+    .spec-stack{border-top:2px solid #252525}
+    .spec-row{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:13px 0;border-bottom:1px solid #9fa1a2;font-size:16px}
+    .spec-row b{text-transform:uppercase;font-size:13px;letter-spacing:.07em}
+
+    .foot-cta{padding:75px 0 82px;background:#111}
+    .foot-cta-inner{display:flex;align-items:end;justify-content:space-between;gap:30px}
+    .foot-cta h2{font-family:"Michroma",sans-serif;font-size:clamp(25px,4vw,42px);line-height:1.12;max-width:720px}
+    .text-link{color:var(--orange);font-family:"Michroma",sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:.08em;white-space:nowrap;padding-bottom:4px;border-bottom:1px solid var(--orange)}
+
+    footer{border-top:1px solid #303030;background:#101010;color:#737577;padding:28px 0 32px;font-size:13px;letter-spacing:.05em}
+
+    @media(max-width:900px){
+      .nav{padding:14px 0;align-items:flex-start;flex-direction:column;gap:14px}
+      .navlinks{display:flex;justify-content:flex-start;gap:12px 16px}
+      .hero{min-height:480px;background-position:62% center}
+      .hero-copy{width:80%;padding:72px 0}
+      .buy-wrap{grid-template-columns:1fr;padding:45px 0 60px}
+      .product-visual{min-height:420px}
+      .purchase{border-left:1px solid #3e3f40;border-top:0;padding:35px 30px}
+      .info-grid{grid-template-columns:1fr;gap:45px}
+      .foot-cta-inner{align-items:flex-start;flex-direction:column}
+    }
+
+    @media(max-width:560px){
+      .shell{width:min(calc(100% - 24px),var(--max))}
+      header{position:relative}
+      .nav{min-height:58px}
+      .brand{font-size:12px}
+      .hero{min-height:440px;background-position:66% center}
+      .hero:before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.24)}
+      .hero-copy{width:94%;padding:62px 0}
+      .hero-note{font-size:16px}
+      .product-visual{min-height:300px}
+      .purchase{padding:30px 22px}
+      .purchase h2{font-size:27px}
+      .price{font-size:39px}
+      .info-band{padding:55px 0}
+      .spec-row{grid-template-columns:110px 1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell nav">
+      <a class="brand" href="index.html">EDGEHOG SYSTEMS</a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="index.html#eh01">EH-01</a>
+        <a href="index.html#photos">Photos</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#specs">Specs</a>
+        <a href="index.html#video">Demos</a>
+        <a class="buy-nav" href="#buy">Buy EH-01</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="shell">
+      <div class="hero-copy">
+        <p class="eyebrow">Edgehog Systems / EH-01</p>
+        <h1>EH<span class="slash">-</span>01</h1>
+        <p class="hero-sub">A compact experimental sampler synth.</p>
+        <p class="hero-note">No menus. No LEDs. No screen. Just control.</p>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="shell buy-wrap" id="buy">
+      <div class="product-visual">
+        <img src="images/Grey%20cover%202%20copy.jpg" alt="Edgehog Systems EH-01 experimental sampler synth" />
+        <div class="corner-mark">EH-01 / Perth, Australia</div>
+      </div>
+
+      <section class="purchase" aria-labelledby="buy-title">
+        <div class="status"><span class="status-dot"></span> Post-Kickstarter orders</div>
+        <h2 id="buy-title">EH-01</h2>
+        <div class="price">A$349 <small>AUD</small></div>
+        <p class="shipping">Shipping calculated separately.</p>
+        <div class="divider"></div>
+        <p class="summary">Compact hands-on sampler / synth built around immediate control, custom samples, sound mangling and modding.</p>
+
+        <ul class="features">
+          <li><b>System</b><span>Synth, Acid / Granular, Voice + samples</span></li>
+          <li><b>Audio</b><span>44.1 kHz stereo output</span></li>
+          <li><b>Samples</b><span>SD + internal memory playback</span></li>
+          <li><b>Control</b><span>No menus / no screen</span></li>
+          <li><b>Modding</b><span>Printable parts + editable code</span></li>
+        </ul>
+
+        <!-- Replace the href below with your Stripe Payment Link. -->
+        <a class="buy-btn" href="YOUR_STRIPE_PAYMENT_LINK_HERE" rel="noopener">
+          <span>Buy EH-01 — A$349</span><span>→</span>
+        </a>
+        <p class="checkout-note">Secure checkout can be handled by Stripe. Configure shipping destinations, address collection and any colour-choice field in the Stripe Payment Link.</p>
+      </section>
+    </div>
+
+    <section class="info-band">
+      <div class="shell info-grid">
+        <div>
+          <div class="section-label">Built for immediate noise</div>
+          <h2>PLAY IT.<br>BREAK IT.<br>MAKE IT YOURS.</h2>
+          <p>EH-01 combines synthesis, a dedicated Acid / Granular engine, formant voice, sample playback, recording, looping and effects in a small physical instrument. The controls stay on the surface so you can get to the useful accidents quickly.</p>
+        </div>
+        <div class="spec-stack">
+          <div class="spec-row"><b>Processor</b><span>Teensy 4.1 / ARM Cortex-M7</span></div>
+          <div class="spec-row"><b>Output</b><span>Stereo digital audio</span></div>
+          <div class="spec-row"><b>Storage</b><span>SD + built-in memory sample banks</span></div>
+          <div class="spec-row"><b>Workflow</b><span>Hands-on / screen-free</span></div>
+          <div class="spec-row"><b>Origin</b><span>Designed in Fremantle, Western Australia</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="foot-cta">
+      <div class="shell foot-cta-inner">
+        <h2>Want the full details before ordering?</h2>
+        <a class="text-link" href="index.html">Back to EH-01 overview →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell">© 2026 Edgehog Systems &nbsp; EH-01 / experimental sampler synth / Perth, Australia</div>
+  </footer>
+</body>
+</html>
